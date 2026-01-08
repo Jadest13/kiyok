@@ -1,6 +1,6 @@
 import React, { useEffect, useRef } from 'react';
 import * as styles from './main.css';
-import { FilterState, SortCriteria, SortDirection } from './types';
+import type { FilterState, SortCriteria } from './types';
 
 interface FilterDropdownProps {
   isOpen: boolean;

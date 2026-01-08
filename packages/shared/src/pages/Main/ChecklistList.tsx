@@ -1,7 +1,7 @@
 import React, { useState } from 'react';
 import { ChecklistCard } from './ChecklistCard';
 import * as styles from './main.css';
-import { Checklist } from './types';
+import type { Checklist } from './types';
 
 interface ChecklistListProps {
   checklists: Checklist[];

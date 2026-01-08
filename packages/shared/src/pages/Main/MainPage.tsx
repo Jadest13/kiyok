@@ -1,8 +1,7 @@
 import React, { useState } from 'react';
-import { webPath } from '../../router';
 import useRouter from '../../router/useRouter';
 import { SuggestionModal } from '../Shared/Components';
-import { Checklist, Template } from '../Shared/models';
+import type { Checklist, Template } from '../Shared/models';
 import { storage } from '../Shared/storage';
 import { ChecklistList } from './ChecklistList';
 import { ConfirmModal } from './ConfirmModal';
@@ -12,7 +11,7 @@ import { MainHeader } from './MainHeader';
 import { MainTitle } from './MainTitle';
 import { MenuDrawer } from './MenuDrawer';
 import * as styles from './main.css';
-import { FilterState } from './types';
+import type { FilterState } from './types';
 import { useChecklists } from './useChecklists';
 
 const MainPage: React.FC = () => {

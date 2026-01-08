@@ -1,6 +1,6 @@
 import { useCallback, useEffect, useMemo, useState } from 'react';
 import useRouter from '../../router/useRouter';
-import { Checklist, ChecklistItem } from '../Shared/models';
+import type { Checklist, ChecklistItem } from '../Shared/models';
 import { storage } from '../Shared/storage';
 
 export const useEditPage = (id: string | undefined) => {

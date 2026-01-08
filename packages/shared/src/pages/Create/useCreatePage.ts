@@ -1,7 +1,7 @@
 import { useCallback, useEffect, useMemo, useState } from 'react';
 import useRouter from '../../router/useRouter';
 import uuidv4 from '../../utils/uuidv4';
-import { Checklist, ChecklistItem, Template } from '../Shared/models';
+import type { Checklist, ChecklistItem, Template } from '../Shared/models';
 import { storage } from '../Shared/storage';
 
 export const useCreatePage = () => {

@@ -1,4 +1,3 @@
-import React from 'react';
 import * as styles from '../styles/fontGuide.css';
 import { theme } from '../styles/theme';
 

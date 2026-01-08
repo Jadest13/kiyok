@@ -1,5 +1,5 @@
 import { ArrowLeft, CheckCircle2, Circle, Edit3 } from 'lucide-react';
-import React, { useMemo } from 'react';
+import React from 'react';
 import useRouter from '../../router/useRouter';
 import * as styles from '../Shared/shared.css';
 import { useDetailPage } from './useDetailPage';

@@ -1,4 +1,3 @@
-import { Search, X } from 'lucide-react';
 import React, { useEffect, useRef, useState } from 'react';
 import * as styles from './shared.css';
 

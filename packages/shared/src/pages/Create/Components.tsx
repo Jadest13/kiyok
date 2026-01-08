@@ -1,4 +1,4 @@
-import { Calendar, Check, Hash } from 'lucide-react';
+import { Calendar, Hash } from 'lucide-react';
 import React, { useState } from 'react';
 import * as styles from '../Shared/shared.css';
 

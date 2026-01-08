@@ -1,4 +1,4 @@
-import { Checklist, DuplicateActivity, Template } from './models';
+import type { Checklist, DuplicateActivity, Template } from './models';
 
 const STORAGE_KEYS = {
   CHECKLISTS: 'kiyok_checklists_v2',

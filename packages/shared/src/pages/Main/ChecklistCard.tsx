@@ -3,7 +3,7 @@ import React from 'react';
 import { formatRelativeTime } from '../../utils/time';
 import { MoreMenu } from './MoreMenu';
 import * as styles from './main.css';
-import { Checklist } from './types';
+import type { Checklist } from './types';
 
 interface ChecklistCardProps {
   checklist: Checklist;

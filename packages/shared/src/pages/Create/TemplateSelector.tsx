@@ -1,7 +1,7 @@
 import { ChevronRight, Copy, FilePlus, Trash2 } from 'lucide-react';
 import React, { useState } from 'react';
 import { ConfirmModal } from '../Shared/Components';
-import { Template } from '../Shared/models';
+import type { Template } from '../Shared/models';
 import * as styles from '../Shared/shared.css';
 
 interface TemplateSelectorProps {

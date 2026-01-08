@@ -1,5 +1,5 @@
 import { useCallback, useEffect, useState } from 'react';
-import { Checklist } from '../Shared/models';
+import type { Checklist } from '../Shared/models';
 import { storage } from '../Shared/storage';
 
 export const useDetailPage = (id: string | undefined) => {

@@ -2,7 +2,7 @@ import { ListFilter, Search } from 'lucide-react';
 import React from 'react';
 import { FilterDropdown } from './FilterDropdown';
 import * as styles from './main.css';
-import { FilterState } from './types';
+import type { FilterState } from './types';
 
 interface MainTitleProps {
   count: number;
